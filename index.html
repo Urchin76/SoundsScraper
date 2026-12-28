@@ -46,11 +46,11 @@
     <div class="stats-grid">
         <div class="stat-card">
             <h3>Totaal Gevonden</h3>
-            <p>2161 items</p>
+            <p>2141 items</p>
         </div>
         <div class="stat-card" style="border-left-color: #27ae60;">
             <h3>Gemiddelde Prijs</h3>
-            <p>€13.14</p>
+            <p>€13.08</p>
         </div>
         <div class="stat-card" style="border-left-color: #8e44ad;">
             <h3>Goedkoopste Item</h3>
@@ -81,7 +81,7 @@
     </div>
 
     <div class="stats-bar">
-        <div id="rowCount" style="font-weight: bold; color: #555;">Totaal getoond: 2161</div>
+        <div id="rowCount" style="font-weight: bold; color: #555;">Totaal getoond: 2141</div>
         <button class="reset-btn" onclick="resetHiddenItems()">🔄 Verborgen items herstellen</button>
     </div>
 
@@ -800,6 +800,15 @@
                 <td><a href="https://www.platomania.nl/artiest/wainwright_rufus" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
+            <tr data-price="14.99" data-url="https://www.platomania.nl/artiest/first_aid_kit">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.platomania.nl/artiest/first_aid_kit')" title="Verberg dit item"></td>
+                <td><span class="badge badge-platomania">Platomania</span></td>
+                <td><b>[LP]</b></td>
+                <td>FIRST AID KIT</td>
+                <td><b>€14.99</b></td>
+                <td><a href="https://www.platomania.nl/artiest/first_aid_kit" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
             <tr data-price="16.99" data-url="https://www.platomania.nl/artiest/arcade_fire">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.platomania.nl/artiest/arcade_fire')" title="Verberg dit item"></td>
                 <td><span class="badge badge-platomania">Platomania</span></td>
@@ -816,15 +825,6 @@
                 <td>OBEL, AGNES</td>
                 <td><b>€16.99</b></td>
                 <td><a href="https://www.platomania.nl/artiest/obel_agnes" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="16.99" data-url="https://www.platomania.nl/artiest/kid_cudi">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.platomania.nl/artiest/kid_cudi')" title="Verberg dit item"></td>
-                <td><span class="badge badge-platomania">Platomania</span></td>
-                <td><b>[LP]</b></td>
-                <td>KID CUDI</td>
-                <td><b>€16.99</b></td>
-                <td><a href="https://www.platomania.nl/artiest/kid_cudi" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="16.99" data-url="https://www.platomania.nl/artiest/lofgren_nils">
@@ -1394,6 +1394,15 @@
                 <td><a href="https://www.platomania.nl/artiest/death" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
+            <tr data-price="19.99" data-url="https://www.platomania.nl/artiest/kid_cudi">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.platomania.nl/artiest/kid_cudi')" title="Verberg dit item"></td>
+                <td><span class="badge badge-platomania">Platomania</span></td>
+                <td><b>[LP]</b></td>
+                <td>KID CUDI</td>
+                <td><b>€19.99</b></td>
+                <td><a href="https://www.platomania.nl/artiest/kid_cudi" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
             <tr data-price="19.99" data-url="https://www.platomania.nl/artiest/my_chemical_romance">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.platomania.nl/artiest/my_chemical_romance')" title="Verberg dit item"></td>
                 <td><span class="badge badge-platomania">Platomania</span></td>
@@ -1736,15 +1745,6 @@
                 <td><a href="https://www.platomania.nl/artiest/talabot_john" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="19.99" data-url="https://www.platomania.nl/artiest/sex_pistols">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.platomania.nl/artiest/sex_pistols')" title="Verberg dit item"></td>
-                <td><span class="badge badge-platomania">Platomania</span></td>
-                <td><b>[LP]</b></td>
-                <td>SEX PISTOLS</td>
-                <td><b>€19.99</b></td>
-                <td><a href="https://www.platomania.nl/artiest/sex_pistols" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="19.99" data-url="https://www.platomania.nl/artiest/gabriels">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.platomania.nl/artiest/gabriels')" title="Verberg dit item"></td>
                 <td><span class="badge badge-platomania">Platomania</span></td>
@@ -1923,15 +1923,6 @@
                 <td>COMMON</td>
                 <td><b>€19.99</b></td>
                 <td><a href="https://www.platomania.nl/artiest/common" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="19.99" data-url="https://www.platomania.nl/artiest/evans_gil">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.platomania.nl/artiest/evans_gil')" title="Verberg dit item"></td>
-                <td><span class="badge badge-platomania">Platomania</span></td>
-                <td><b>[LP]</b></td>
-                <td>EVANS, GIL</td>
-                <td><b>€19.99</b></td>
-                <td><a href="https://www.platomania.nl/artiest/evans_gil" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="19.99" data-url="https://www.platomania.nl/artiest/reed_lou">
@@ -2256,15 +2247,6 @@
                 <td>ARCTIC MONKEYS</td>
                 <td><b>€19.99</b></td>
                 <td><a href="https://www.platomania.nl/artiest/arctic_monkeys" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="19.99" data-url="https://www.platomania.nl/artiest/crockett_charley">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.platomania.nl/artiest/crockett_charley')" title="Verberg dit item"></td>
-                <td><span class="badge badge-platomania">Platomania</span></td>
-                <td><b>[LP]</b></td>
-                <td>CROCKETT, CHARLEY</td>
-                <td><b>€19.99</b></td>
-                <td><a href="https://www.platomania.nl/artiest/crockett_charley" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="19.99" data-url="https://www.platomania.nl/artiest/gogo_penguin">
@@ -3698,15 +3680,6 @@
                 <td><a href="https://www.sounds.nl/detail/3082619/cd/lower_dens/nootropics" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="5.0" data-url="https://www.sounds.nl/detail/4550951/cd/lynyrd_skynyrd/bmg_8-track_classics_live">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4550951/cd/lynyrd_skynyrd/bmg_8-track_classics_live')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[CD]</b></td>
-                <td>Bmg 8-track Classics Live</td>
-                <td><b>€5.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4550951/cd/lynyrd_skynyrd/bmg_8-track_classics_live" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="5.0" data-url="https://www.sounds.nl/detail/4387846/cd/machine_gun_kelly/tickets_to_my_downfall">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4387846/cd/machine_gun_kelly/tickets_to_my_downfall')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -3813,15 +3786,6 @@
                 <td>Brilliant Corners</td>
                 <td><b>€5.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4402693/cd/monklonius/brilliant_corners" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="5.0" data-url="https://www.sounds.nl/detail/4226682/cd/mono/formica_blues">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4226682/cd/mono/formica_blues')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[CD]</b></td>
-                <td>Formica Blues</td>
-                <td><b>€5.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4226682/cd/mono/formica_blues" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="5.0" data-url="https://www.sounds.nl/detail/4167238/cd/mr_jukes_&amp;_barney_artist/the_locket">
@@ -4980,7 +4944,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/3949829/cd/who/who')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Who - Who 1 CD | Releasedatum:  6 december 2019 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 5.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Who - Who 1 CD | Releasedatum:  6 december 2019 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 5.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€5.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/3949829/cd/who/who" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -5061,7 +5025,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4204919/cd/adele/30')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Adele - 30 Incl. 16pg. Booklet 1 CD | Releasedatum: 19 november 2021 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 5.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Adele - 30 Incl. 16pg. Booklet 1 CD | Releasedatum: 19 november 2021 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 5.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€5.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4204919/cd/adele/30" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -5079,7 +5043,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4421338/cd/shania_twain/now')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Shania Twain - Now 1 CD | Releasedatum:  3 mei 2023 Genre: COUNTRY Op Voorraad Meer info &gt;&gt;&gt; € 5.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Shania Twain - Now 1 CD | Releasedatum:  3 mei 2023 Genre: COUNTRY Op Voorraad Meer info &gt;&gt;&gt; € 5.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€5.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4421338/cd/shania_twain/now" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -5354,15 +5318,6 @@
                 <td><a href="https://www.sounds.nl/detail/1777202/cd/john_gary/heart_filled_with_soul_ch" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="5.0" data-url="https://www.sounds.nl/detail/1845068/cd/john_gary/that_warm_&amp;_tender_one_&amp;">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/1845068/cd/john_gary/that_warm_&amp;_tender_one_&amp;')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[CD]</b></td>
-                <td>That Warm &amp; Tender/one &amp;</td>
-                <td><b>€5.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/1845068/cd/john_gary/that_warm_&amp;_tender_one_&amp;" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="5.0" data-url="https://www.sounds.nl/detail/4327312/cd/n_e_r_d/nothing">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4327312/cd/n_e_r_d/nothing')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -5406,15 +5361,6 @@
                 <td>Incredible Jazz Guitar Of</td>
                 <td><b>€5.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4246224/cd/wes_montgomery/incredible_jazz_guitar_of" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="5.0" data-url="https://www.sounds.nl/detail/2075974/cd/john_gary/so_tenderly_a_little_bitt">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/2075974/cd/john_gary/so_tenderly_a_little_bitt')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[CD]</b></td>
-                <td>So Tenderly/a Little Bitt</td>
-                <td><b>€5.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/2075974/cd/john_gary/so_tenderly_a_little_bitt" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="5.0" data-url="https://www.sounds.nl/detail/3988598/cd/5_seconds_of_summer/calm">
@@ -5556,18 +5502,63 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4249921/cd/arcade_fire/we')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Arcade Fire - We Incl. 14 Postcards &amp; Polaroids / Sticker 1 CD | Releasedatum:  6 mei 2022 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 5.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Arcade Fire - We Incl. 14 Postcards &amp; Polaroids / Sticker 1 CD | Releasedatum:  6 mei 2022 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 5.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€5.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4249921/cd/arcade_fire/we" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="5.0" data-url="https://www.sounds.nl/detail/3760936/cd/john_gary/essential_-rca_100_years">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/3760936/cd/john_gary/essential_-rca_100_years')" title="Verberg dit item"></td>
+            <tr data-price="5.0" data-url="https://www.sounds.nl/detail/4133540/cd/charles_lloyd_&amp;_the_marvels/tone_poem">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4133540/cd/charles_lloyd_&amp;_the_marvels/tone_poem')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Essential -rca 100 Years</td>
+                <td>Tone Poem</td>
                 <td><b>€5.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/3760936/cd/john_gary/essential_-rca_100_years" target="_blank" class="buy-btn">Bekijk</a></td>
+                <td><a href="https://www.sounds.nl/detail/4133540/cd/charles_lloyd_&amp;_the_marvels/tone_poem" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="5.0" data-url="https://www.sounds.nl/detail/1922713/cd/john_gary/very_best_of">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/1922713/cd/john_gary/very_best_of')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[CD]</b></td>
+                <td>Very Best Of</td>
+                <td><b>€5.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/1922713/cd/john_gary/very_best_of" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="5.0" data-url="https://www.sounds.nl/detail/4323582/cd/kelis/food">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4323582/cd/kelis/food')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[CD]</b></td>
+                <td>Food</td>
+                <td><b>€5.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/4323582/cd/kelis/food" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="5.0" data-url="https://www.sounds.nl/detail/4264611/cd/lykke_li/eyeye">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4264611/cd/lykke_li/eyeye')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[CD]</b></td>
+                <td>Eyeye</td>
+                <td><b>€5.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/4264611/cd/lykke_li/eyeye" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="5.0" data-url="https://www.sounds.nl/detail/4614425/cd/margo_price/midwest_farmer&#x27;s_daughter">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4614425/cd/margo_price/midwest_farmer&#x27;s_daughter')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[CD]</b></td>
+                <td>Midwest Farmer&#x27;s Daughter</td>
+                <td><b>€5.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/4614425/cd/margo_price/midwest_farmer&#x27;s_daughter" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="5.0" data-url="https://www.sounds.nl/detail/4558210/cd/status_quo/pictures_of_matchstick_men">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4558210/cd/status_quo/pictures_of_matchstick_men')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[CD]</b></td>
+                <td>Pictures Of Matchstick Men</td>
+                <td><b>€5.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/4558210/cd/status_quo/pictures_of_matchstick_men" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="7.0" data-url="https://www.sounds.nl/detail/3169780/lp/amateur_best/no_thrills">
@@ -6164,15 +6155,6 @@
                 <td><a href="https://www.sounds.nl/detail/4393489/cd/joachim__badenhorst_&amp;_zero_years_kid/geen_grenzen" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="7.0" data-url="https://www.sounds.nl/detail/4592065/cd/joe_bonamassa/royal_tea">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4592065/cd/joe_bonamassa/royal_tea')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[CD]</b></td>
-                <td>Royal Tea</td>
-                <td><b>€7.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4592065/cd/joe_bonamassa/royal_tea" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="7.0" data-url="https://www.sounds.nl/detail/4383135/cd/jon_langston/heart_on_ice">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4383135/cd/jon_langston/heart_on_ice')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -6186,7 +6168,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4355296/cd/jordy/boy')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Jordy - Boy 1 CD | Releasedatum: 21 april 2023 Genre: POP import usa Op Voorraad Meer info &gt;&gt;&gt; € 7.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Jordy - Boy 1 CD | Releasedatum: 21 april 2023 Genre: POP import usa Op Voorraad Meer info &gt;&gt;&gt; € 7.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€7.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4355296/cd/jordy/boy" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -6753,7 +6735,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4417665/cd/super_junior_d&amp;e/606')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Super Junior D&amp;e - 606 1 CD | Releasedatum:  5 april 2024 Genre: K-POP Op Voorraad Meer info &gt;&gt;&gt; € 7.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Super Junior D&amp;e - 606 1 CD | Releasedatum:  5 april 2024 Genre: K-POP Op Voorraad Meer info &gt;&gt;&gt; € 7.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€7.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4417665/cd/super_junior_d&amp;e/606" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -6965,15 +6947,6 @@
                 <td><a href="https://www.sounds.nl/detail/2597879/cd/willie_nelson/heartaches" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="7.0" data-url="https://www.sounds.nl/detail/4129107/lp/various/shithouse">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4129107/lp/various/shithouse')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Shithouse</td>
-                <td><b>€7.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4129107/lp/various/shithouse" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="7.0" data-url="https://www.sounds.nl/detail/4356937/cd/younite/bit_part_1">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4356937/cd/younite/bit_part_1')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -6999,15 +6972,6 @@
                 <td>Together In Lonesome</td>
                 <td><b>€7.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4388304/cd/youth_fountain/together_in_lonesome" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="7.0" data-url="https://www.sounds.nl/detail/3498643/lp/various/long_road_(british_red_cross)">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/3498643/lp/various/long_road_(british_red_cross)')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Long Road (british Red Cross)</td>
-                <td><b>€7.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/3498643/lp/various/long_road_(british_red_cross)" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="7.0" data-url="https://www.sounds.nl/detail/4585390/cd/devin_townsend/acoustically_inclined__live_in_leeds">
@@ -7136,15 +7100,6 @@
                 <td><a href="https://www.sounds.nl/detail/1469135/cd/mike_oldfield/the_songs_of_distant_earth" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="7.0" data-url="https://www.sounds.nl/detail/3118609/cd/sepultura/schizophrenia">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/3118609/cd/sepultura/schizophrenia')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[CD]</b></td>
-                <td>Schizophrenia</td>
-                <td><b>€7.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/3118609/cd/sepultura/schizophrenia" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="7.0" data-url="https://www.sounds.nl/detail/3994457/cd/trivium/what_the_dead_men_say">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/3994457/cd/trivium/what_the_dead_men_say')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -7161,6 +7116,24 @@
                 <td>Scaled And Icy</td>
                 <td><b>€7.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4152131/cd/twenty_one_pilots/scaled_and_icy" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="7.0" data-url="https://www.sounds.nl/detail/4589576/cd/clash/combat_rock_+_the_people&#x27;s_hall">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4589576/cd/clash/combat_rock_+_the_people&#x27;s_hall')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[CD]</b></td>
+                <td>Combat Rock + The People&#x27;s Hall</td>
+                <td><b>€7.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/4589576/cd/clash/combat_rock_+_the_people&#x27;s_hall" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="7.0" data-url="https://www.sounds.nl/detail/4517140/cd/sons/hallo">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4517140/cd/sons/hallo')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[CD]</b></td>
+                <td>Hallo</td>
+                <td><b>€7.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/4517140/cd/sons/hallo" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="10.0" data-url="https://www.sounds.nl/detail/4169459/lp/anne-marie/therapy">
@@ -7334,15 +7307,6 @@
                 <td><a href="https://www.sounds.nl/detail/4271401/lp/oliver_sim/hideous_bastard" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="10.0" data-url="https://www.sounds.nl/detail/4432334/lp/ray_conniff/the_best_of_ray_conniff">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4432334/lp/ray_conniff/the_best_of_ray_conniff')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>The Best Of Ray Conniff</td>
-                <td><b>€10.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4432334/lp/ray_conniff/the_best_of_ray_conniff" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="10.0" data-url="https://www.sounds.nl/detail/4466719/lp/roy_orbison/orbison_way">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4466719/lp/roy_orbison/orbison_way')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -7401,7 +7365,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4483594/cd/aime_simone/rev')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Aime Simone - Rev 1 CD | Releasedatum:  4 april 2025 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 10.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Aime Simone - Rev 1 CD | Releasedatum:  4 april 2025 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 10.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€10.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4483594/cd/aime_simone/rev" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -7413,15 +7377,6 @@
                 <td>Dwalen En Dromen</td>
                 <td><b>€10.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4539596/cd/anne-tjerk_mante/dwalen_en_dromen" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="10.0" data-url="https://www.sounds.nl/detail/4404873/cd/atreyu/the_beautiful_dark_of_life">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4404873/cd/atreyu/the_beautiful_dark_of_life')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[CD]</b></td>
-                <td>The Beautiful Dark Of Life</td>
-                <td><b>€10.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4404873/cd/atreyu/the_beautiful_dark_of_life" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="10.0" data-url="https://www.sounds.nl/detail/4478972/cd/benmont_tench/the_melancholy_season">
@@ -7509,7 +7464,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4364687/cd/coi_leray/coi')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Coi Leray - Coi 1 CD | Releasedatum: 14 juli 2023 Genre: HIP HOP &amp; RAP Op Voorraad Meer info &gt;&gt;&gt; € 10.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Coi Leray - Coi 1 CD | Releasedatum: 14 juli 2023 Genre: HIP HOP &amp; RAP Op Voorraad Meer info &gt;&gt;&gt; € 10.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€10.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4364687/cd/coi_leray/coi" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -7554,7 +7509,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4430680/cd/daryl_hall/d')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Daryl Hall - D 1 CD | Releasedatum: 21 juni 2024 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 10.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Daryl Hall - D 1 CD | Releasedatum: 21 juni 2024 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 10.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€10.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4430680/cd/daryl_hall/d" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -7608,7 +7563,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4457039/cd/drake/416')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Drake - 416 1 CD | Releasedatum: 15 november 2024 Genre: HIP HOP &amp; RAP Op Voorraad Meer info &gt;&gt;&gt; € 10.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Drake - 416 1 CD | Releasedatum: 15 november 2024 Genre: HIP HOP &amp; RAP Op Voorraad Meer info &gt;&gt;&gt; € 10.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€10.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4457039/cd/drake/416" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -7806,7 +7761,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4403601/cd/il_divo/xx')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Il Divo - Xx 1 CD | Releasedatum:  9 februari 2024 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 10.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Il Divo - Xx 1 CD | Releasedatum:  9 februari 2024 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 10.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€10.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4403601/cd/il_divo/xx" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -7824,7 +7779,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4485907/cd/jack_van_cleaf/jvc')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Jack Van Cleaf - Jvc 1 CD | Releasedatum: 16 mei 2025 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 10.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Jack Van Cleaf - Jvc 1 CD | Releasedatum: 16 mei 2025 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 10.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€10.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4485907/cd/jack_van_cleaf/jvc" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -8396,15 +8351,6 @@
                 <td><a href="https://www.sounds.nl/detail/4058018/cd/marc_o_reilly/l&#x27;%C3%AAtre_politique" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="10.0" data-url="https://www.sounds.nl/detail/4144960/lp/various/bills_&amp;_aches_&amp;_blues">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4144960/lp/various/bills_&amp;_aches_&amp;_blues')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Bills &amp; Aches &amp; Blues</td>
-                <td><b>€10.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4144960/lp/various/bills_&amp;_aches_&amp;_blues" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="10.0" data-url="https://www.sounds.nl/detail/3465166/cd/kyuhyun_(super_junior)/kyuhyun">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/3465166/cd/kyuhyun_(super_junior)/kyuhyun')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -8531,15 +8477,6 @@
                 <td><a href="https://www.sounds.nl/detail/4419012/cd/zayn/room_under_the_stairs" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="10.0" data-url="https://www.sounds.nl/detail/4285636/cd/zico/grown_ass_kid">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4285636/cd/zico/grown_ass_kid')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[CD]</b></td>
-                <td>Grown Ass Kid</td>
-                <td><b>€10.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4285636/cd/zico/grown_ass_kid" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="10.0" data-url="https://www.sounds.nl/detail/3964969/lp/various/hanukkah+">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/3964969/lp/various/hanukkah+')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -8567,15 +8504,6 @@
                 <td><a href="https://www.sounds.nl/detail/3890635/lp/yuna/chapters_-ltd-" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="10.0" data-url="https://www.sounds.nl/detail/4490008/cd/various/eurovision_song_contest_basel_2025">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4490008/cd/various/eurovision_song_contest_basel_2025')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[CD]</b></td>
-                <td>Eurovision Song Contest Basel 2025</td>
-                <td><b>€10.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4490008/cd/various/eurovision_song_contest_basel_2025" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="10.0" data-url="https://www.sounds.nl/detail/4231120/lp/various/against_all_odds">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4231120/lp/various/against_all_odds')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -8601,6 +8529,33 @@
                 <td>This Way</td>
                 <td><b>€10.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4388621/lp/total_touch/this_way" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="10.0" data-url="https://www.sounds.nl/detail/4503000/lp/garth_brooks/fresh_horses">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4503000/lp/garth_brooks/fresh_horses')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[LP]</b></td>
+                <td>Fresh Horses</td>
+                <td><b>€10.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/4503000/lp/garth_brooks/fresh_horses" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="10.0" data-url="https://www.sounds.nl/detail/4575425/cd/amyl_and_the_sniffers/giddy_up___big_attraction">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4575425/cd/amyl_and_the_sniffers/giddy_up___big_attraction')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[CD]</b></td>
+                <td>Giddy Up / Big Attraction</td>
+                <td><b>€10.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/4575425/cd/amyl_and_the_sniffers/giddy_up___big_attraction" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="10.0" data-url="https://www.sounds.nl/detail/4440279/cd/floating_points/cascade">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4440279/cd/floating_points/cascade')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[CD]</b></td>
+                <td>Cascade</td>
+                <td><b>€10.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/4440279/cd/floating_points/cascade" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="12.0" data-url="https://www.sounds.nl/detail/4331766/lp/dollar/shooting_stars">
@@ -8846,15 +8801,6 @@
                 <td><a href="https://www.sounds.nl/detail/4271436/cd/drippin/villain_:_zero" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="12.0" data-url="https://www.sounds.nl/detail/4533508/lp/various/black_panther:_wakanda_forever_-_original_soundtrack">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4533508/lp/various/black_panther:_wakanda_forever_-_original_soundtrack')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Black Panther: Wakanda Forever - Original Soundtrack</td>
-                <td><b>€12.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4533508/lp/various/black_panther:_wakanda_forever_-_original_soundtrack" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="12.0" data-url="https://www.sounds.nl/detail/4065925/cd/eagles/live_from_the_forum_mmxviii">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4065925/cd/eagles/live_from_the_forum_mmxviii')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -9098,15 +9044,6 @@
                 <td><a href="https://www.sounds.nl/detail/4289429/lp/brian_eno/foreverandevernomore" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="15.0" data-url="https://www.sounds.nl/detail/4497345/lp/candido/conga_soul">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4497345/lp/candido/conga_soul')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Conga Soul</td>
-                <td><b>€15.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4497345/lp/candido/conga_soul" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="15.0" data-url="https://www.sounds.nl/detail/3989610/lp/cannonball_adderley/somethin&#x27;_else">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/3989610/lp/cannonball_adderley/somethin&#x27;_else')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -9276,15 +9213,6 @@
                 <td>Girl Of My Dreams</td>
                 <td><b>€15.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4444246/lp/fletcher/girl_of_my_dreams" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="15.0" data-url="https://www.sounds.nl/detail/3724173/lp/francoise_hardy/francoise_hardy">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/3724173/lp/francoise_hardy/francoise_hardy')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Francoise Hardy</td>
-                <td><b>€15.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/3724173/lp/francoise_hardy/francoise_hardy" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="15.0" data-url="https://www.sounds.nl/detail/4386322/lp/frank_boeijen/schaduw_van_de_liefde">
@@ -9516,7 +9444,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4490029/lp/lights/a6')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Lights - A6 Orange 1 LP | Releasedatum: 23 mei 2025 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Lights - A6 Orange 1 LP | Releasedatum: 23 mei 2025 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€15.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4490029/lp/lights/a6" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -9894,7 +9822,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4263196/lp/role_model/rx')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Role Model - Rx 180gr. 1 LP | Releasedatum:  5 augustus 2022 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Role Model - Rx 180gr. 1 LP | Releasedatum:  5 augustus 2022 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€15.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4263196/lp/role_model/rx" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -10115,15 +10043,6 @@
                 <td><a href="https://www.sounds.nl/detail/4375140/cd/g_i-dle/special_ep:_heat" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="15.0" data-url="https://www.sounds.nl/detail/4490135/cd/ghostface_killah/36_seasons">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4490135/cd/ghostface_killah/36_seasons')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[CD]</b></td>
-                <td>36 Seasons</td>
-                <td><b>€15.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4490135/cd/ghostface_killah/36_seasons" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="15.0" data-url="https://www.sounds.nl/detail/4320626/cd/girls&#x27;_generation/2022_winter_smtown_:_smcu_palace">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4320626/cd/girls&#x27;_generation/2022_winter_smtown_:_smcu_palace')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -10245,7 +10164,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4316001/cd/secret_number/tap')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Secret Number - Tap 5th Single / 128pg. Photobook 1 CD | Releasedatum:  2 december 2022 Genre: K-POP Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Secret Number - Tap 5th Single / 128pg. Photobook 1 CD | Releasedatum:  2 december 2022 Genre: K-POP Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€15.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4316001/cd/secret_number/tap" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -10389,7 +10308,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/3383660/lp/elvis_presley/50_000_000_elvis_fans_can&#x27;t_be_wrong_(elvis&#x27;_gold_records__vol__2)')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Elvis Presley - 50,000,000 Elvis Fans Can&#x27;t Be Wrong (elvis&#x27; Gold Records, Vol. 2) 180gr. 1 LP | Releasedatum:  2 december 2019 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Elvis Presley - 50,000,000 Elvis Fans Can&#x27;t Be Wrong (elvis&#x27; Gold Records, Vol. 2) 180gr. 1 LP | Releasedatum:  2 december 2019 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€15.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/3383660/lp/elvis_presley/50_000_000_elvis_fans_can&#x27;t_be_wrong_(elvis&#x27;_gold_records__vol__2)" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -10461,7 +10380,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4346317/lp/turnstyles/ii')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Turnstyles - Ii 1 LP | Releasedatum: 14 april 2023 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Turnstyles - Ii 1 LP | Releasedatum: 14 april 2023 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€15.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4346317/lp/turnstyles/ii" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -10479,7 +10398,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4438451/lp/uk/uk')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Uk - Uk Coloured Vinyl 1 LP | Releasedatum: 26 juni 2024 Genre: PUNK import europa Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Uk - Uk Coloured Vinyl 1 LP | Releasedatum: 26 juni 2024 Genre: PUNK import europa Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€15.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4438451/lp/uk/uk" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -10488,7 +10407,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4417668/cd/super_junior_d&amp;e/606')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[CD]</b></td>
-                <td>Super Junior D&amp;e - 606 1 CD | Releasedatum:  5 april 2024 Genre: K-POP Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Super Junior D&amp;e - 606 1 CD | Releasedatum:  5 april 2024 Genre: K-POP Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€15.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4417668/cd/super_junior_d&amp;e/606" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -10581,15 +10500,6 @@
                 <td>Fun In Acapulco</td>
                 <td><b>€15.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4278939/lp/elvis_presley/fun_in_acapulco" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="15.0" data-url="https://www.sounds.nl/detail/4417731/lp/elvis_presley/elvis">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4417731/lp/elvis_presley/elvis')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Elvis</td>
-                <td><b>€15.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4417731/lp/elvis_presley/elvis" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="15.0" data-url="https://www.sounds.nl/detail/4547115/cd/blackpink/deadline">
@@ -10758,7 +10668,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4357907/lp/who/who')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Who - Who 1 LP | Releasedatum: 28 april 2023 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Who - Who 1 LP | Releasedatum: 28 april 2023 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€15.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4357907/lp/who/who" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -10916,15 +10826,6 @@
                 <td><a href="https://www.sounds.nl/detail/4504318/lp/barr_brothers/let_it_hiss" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="15.0" data-url="https://www.sounds.nl/detail/4394687/lp/charif_megarbane/marzipan">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4394687/lp/charif_megarbane/marzipan')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Marzipan</td>
-                <td><b>€15.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4394687/lp/charif_megarbane/marzipan" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="15.0" data-url="https://www.sounds.nl/detail/4489619/lp/cristovam/desert_of_fools">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4489619/lp/cristovam/desert_of_fools')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -10950,15 +10851,6 @@
                 <td>Little Red Record</td>
                 <td><b>€15.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/3879742/lp/matching_mole/little_red_record" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="15.0" data-url="https://www.sounds.nl/detail/4552127/lp/pedro_santos/krishnanda">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4552127/lp/pedro_santos/krishnanda')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Krishnanda</td>
-                <td><b>€15.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4552127/lp/pedro_santos/krishnanda" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="15.0" data-url="https://www.sounds.nl/detail/4148040/lp/hiatus_kaiyote/mood_valiant">
@@ -10992,7 +10884,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4249920/lp/arcade_fire/we')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Arcade Fire - We 180gr. / Incl. Folded Poster / Sticker / Postcard 1 LP | Releasedatum:  6 mei 2022 Genre: DANCE Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Arcade Fire - We 180gr. / Incl. Folded Poster / Sticker / Postcard 1 LP | Releasedatum:  6 mei 2022 Genre: DANCE Op Voorraad Meer info &gt;&gt;&gt; € 15.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€15.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4249920/lp/arcade_fire/we" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -11204,15 +11096,6 @@
                 <td><a href="https://www.sounds.nl/detail/4417959/lp/soul_asylum/say_what_you_will___everything_can_happen" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="15.0" data-url="https://www.sounds.nl/detail/3728002/lp/various/christmas_gift_for_you">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/3728002/lp/various/christmas_gift_for_you')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Christmas Gift For You</td>
-                <td><b>€15.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/3728002/lp/various/christmas_gift_for_you" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="15.0" data-url="https://www.sounds.nl/detail/4416577/lp/various/this_is_mod_1960-1968">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4416577/lp/various/this_is_mod_1960-1968')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -11247,15 +11130,6 @@
                 <td>Early L.a.</td>
                 <td><b>€15.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4203694/lp/various/early_l_a_" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="15.0" data-url="https://www.sounds.nl/detail/4196843/lp/various/christmas__1_hits__-_the_ultimate_collection__new_artwork_">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4196843/lp/various/christmas__1_hits__-_the_ultimate_collection__new_artwork_')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Christmas #1 Hits  - The Ultimate Collection [new Artwork]</td>
-                <td><b>€15.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4196843/lp/various/christmas__1_hits__-_the_ultimate_collection__new_artwork_" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="15.0" data-url="https://www.sounds.nl/detail/4520784/lp/zzz/konnichiwa_-_guten_tag_-_money_money">
@@ -11303,6 +11177,15 @@
                 <td><a href="https://www.sounds.nl/detail/4390978/cd/kingdom/history_of_kingdom_:_part_vii__jahan" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
+            <tr data-price="15.0" data-url="https://www.sounds.nl/detail/4384746/cd/le_sserafim/unforgiven">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4384746/cd/le_sserafim/unforgiven')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[CD]</b></td>
+                <td>Unforgiven</td>
+                <td><b>€15.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/4384746/cd/le_sserafim/unforgiven" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
             <tr data-price="17.0" data-url="https://www.sounds.nl/uitverkoop/1/lp/all/tit">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/uitverkoop/1/lp/all/tit')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -11325,7 +11208,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4483588/lp/aime_simone/rev')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Aime Simone - Rev 1 LP | Releasedatum:  4 april 2025 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 17.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Aime Simone - Rev 1 LP | Releasedatum:  4 april 2025 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 17.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€17.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4483588/lp/aime_simone/rev" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -11355,15 +11238,6 @@
                 <td>Outside Problems</td>
                 <td><b>€17.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4375895/lp/andrew_bird/outside_problems" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="17.0" data-url="https://www.sounds.nl/detail/4263136/lp/andrew_bird/inside_problems">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4263136/lp/andrew_bird/inside_problems')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Inside Problems</td>
-                <td><b>€17.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4263136/lp/andrew_bird/inside_problems" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="17.0" data-url="https://www.sounds.nl/detail/4435496/lp/andrew_combs/dream_pictures">
@@ -11451,7 +11325,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4483761/lp/big_brave/ost')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Big Brave - Ost 1 LP | Releasedatum: 25 april 2025 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 17.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Big Brave - Ost 1 LP | Releasedatum: 25 april 2025 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 17.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€17.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4483761/lp/big_brave/ost" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -11843,15 +11717,6 @@
                 <td><a href="https://www.sounds.nl/detail/4440110/lp/my_brightest_diamond/fight_the_real_terror" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="17.0" data-url="https://www.sounds.nl/detail/4333208/lp/nancy_sinatra_&amp;_lee_hazlewood/nancy_&amp;_lee_again">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4333208/lp/nancy_sinatra_&amp;_lee_hazlewood/nancy_&amp;_lee_again')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Nancy &amp; Lee Again</td>
-                <td><b>€17.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4333208/lp/nancy_sinatra_&amp;_lee_hazlewood/nancy_&amp;_lee_again" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="17.0" data-url="https://www.sounds.nl/detail/3990482/lp/nnamdi/brat">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/3990482/lp/nnamdi/brat')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -11949,15 +11814,6 @@
                 <td>Drums A Go-go</td>
                 <td><b>€17.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4420024/lp/sandy_nelson/drums_a_go-go" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="17.0" data-url="https://www.sounds.nl/detail/4518107/lp/screamin&#x27;_jay_hawkins/i_put_a_spell_on_you">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4518107/lp/screamin&#x27;_jay_hawkins/i_put_a_spell_on_you')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>I Put A Spell On You</td>
-                <td><b>€17.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4518107/lp/screamin&#x27;_jay_hawkins/i_put_a_spell_on_you" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="17.0" data-url="https://www.sounds.nl/detail/4476358/lp/sex_pistols/live_in_the_u_s_a__1978_-_atlanta">
@@ -12414,7 +12270,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4456798/lp/white_denim/12')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>White Denim - 12 1 LP | Releasedatum:  6 december 2024 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 17.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>White Denim - 12 1 LP | Releasedatum:  6 december 2024 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 17.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€17.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4456798/lp/white_denim/12" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -12540,7 +12396,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4445235/lp/neil_young_&amp;_crazy_horse/arc')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Neil Young &amp; Crazy Horse - Arc 1 LP | Releasedatum:  4 oktober 2024 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 17.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Neil Young &amp; Crazy Horse - Arc 1 LP | Releasedatum:  4 oktober 2024 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 17.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€17.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4445235/lp/neil_young_&amp;_crazy_horse/arc" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -12828,9 +12684,36 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/uitverkoop/1/cd/all/art')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>CD (729)</td>
+                <td>CD (731)</td>
                 <td><b>€17.00</b></td>
                 <td><a href="https://www.sounds.nl/uitverkoop/1/cd/all/art" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="17.0" data-url="https://www.sounds.nl/detail/4332665/lp/chuck_berry/berry_is_on_top">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4332665/lp/chuck_berry/berry_is_on_top')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[LP]</b></td>
+                <td>Berry Is On Top</td>
+                <td><b>€17.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/4332665/lp/chuck_berry/berry_is_on_top" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="17.0" data-url="https://www.sounds.nl/detail/4557231/lp/ella_fitzgerald_&amp;_louis_armstrong/ella_&amp;_louis">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4557231/lp/ella_fitzgerald_&amp;_louis_armstrong/ella_&amp;_louis')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[LP]</b></td>
+                <td>Ella &amp; Louis</td>
+                <td><b>€17.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/4557231/lp/ella_fitzgerald_&amp;_louis_armstrong/ella_&amp;_louis" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="17.0" data-url="https://www.sounds.nl/detail/2831389/lp/ella_fitzgerald_&amp;_louis_armstrong/ella_fitzgerald_&amp;_louis_armstrong">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/2831389/lp/ella_fitzgerald_&amp;_louis_armstrong/ella_fitzgerald_&amp;_louis_armstrong')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[LP]</b></td>
+                <td>Ella Fitzgerald &amp; Louis Armstrong</td>
+                <td><b>€17.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/2831389/lp/ella_fitzgerald_&amp;_louis_armstrong/ella_fitzgerald_&amp;_louis_armstrong" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="20.0" data-url="https://www.sounds.nl/detail/4414659/lp/accused/baked_tapes">
@@ -12936,7 +12819,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4483747/lp/big_brave/ost')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Big Brave - Ost Crystal Clear 1 LP | Releasedatum: 25 april 2025 Genre: VARIOUS AUDIO Op Voorraad Meer info &gt;&gt;&gt; € 20.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Big Brave - Ost Crystal Clear 1 LP | Releasedatum: 25 april 2025 Genre: VARIOUS AUDIO Op Voorraad Meer info &gt;&gt;&gt; € 20.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€20.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4483747/lp/big_brave/ost" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -13008,7 +12891,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4463391/lp/buckcherry/15')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Buckcherry - 15 Clear 1 LP | Releasedatum: 17 januari 2025 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 20.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Buckcherry - 15 Clear 1 LP | Releasedatum: 17 januari 2025 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 20.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€20.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4463391/lp/buckcherry/15" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -13251,7 +13134,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4484820/lp/kati_ran/lys')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Kati Ran - Lys Natural 1 LP | Releasedatum: 18 april 2025 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 20.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Kati Ran - Lys Natural 1 LP | Releasedatum: 18 april 2025 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 20.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€20.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4484820/lp/kati_ran/lys" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -13386,7 +13269,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4438719/lp/nelly_furtado/7')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Nelly Furtado - 7 Clear 1 LP | Releasedatum: 20 september 2024 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 20.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Nelly Furtado - 7 Clear 1 LP | Releasedatum: 20 september 2024 Genre: POP Op Voorraad Meer info &gt;&gt;&gt; € 20.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€20.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4438719/lp/nelly_furtado/7" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -13715,15 +13598,6 @@
                 <td><a href="https://www.sounds.nl/detail/4522950/lp/distillers/coral_fang" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="20.0" data-url="https://www.sounds.nl/detail/4237456/lp/neil_young/royce_hall_1971">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4237456/lp/neil_young/royce_hall_1971')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Royce Hall 1971</td>
-                <td><b>€20.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4237456/lp/neil_young/royce_hall_1971" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="20.0" data-url="https://www.sounds.nl/detail/4493947/lp/nils_frahm/night">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4493947/lp/nils_frahm/night')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -13740,15 +13614,6 @@
                 <td>Ravel: The Piano Works (decca The Collection)</td>
                 <td><b>€20.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4507997/lp/pascal_roge/ravel:_the_piano_works_(decca_the_collection)" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="20.0" data-url="https://www.sounds.nl/detail/4449944/lp/peter_tosh/mystic_man">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4449944/lp/peter_tosh/mystic_man')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Mystic Man</td>
-                <td><b>€20.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4449944/lp/peter_tosh/mystic_man" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="20.0" data-url="https://www.sounds.nl/detail/4437811/lp/tycho/infinite_health">
@@ -13875,15 +13740,6 @@
                 <td>Wonderful.. -coloured-</td>
                 <td><b>€20.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4092930/lp/trijntje__oosterhuis_&amp;_ja/wonderful___-coloured-" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="20.0" data-url="https://www.sounds.nl/detail/4523291/lp/alex__christensen_&amp;_the_berlin_orchestra/classical_dance-simply_the_best">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4523291/lp/alex__christensen_&amp;_the_berlin_orchestra/classical_dance-simply_the_best')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Classical Dance-simply The Best</td>
-                <td><b>€20.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4523291/lp/alex__christensen_&amp;_the_berlin_orchestra/classical_dance-simply_the_best" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="20.0" data-url="https://www.sounds.nl/detail/4283270/lp/tom_chaplin/midpoint">
@@ -14030,24 +13886,6 @@
                 <td><a href="https://www.sounds.nl/detail/3338798/lp/muddy_waters/original_blues_classics" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="20.0" data-url="https://www.sounds.nl/detail/4339895/lp/various/top_40_-_reggae_(coloured)">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4339895/lp/various/top_40_-_reggae_(coloured)')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Top 40 - Reggae (coloured)</td>
-                <td><b>€20.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4339895/lp/various/top_40_-_reggae_(coloured)" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="20.0" data-url="https://www.sounds.nl/detail/4445574/lp/various/licorice_pizza">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4445574/lp/various/licorice_pizza')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Licorice Pizza</td>
-                <td><b>€20.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4445574/lp/various/licorice_pizza" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="20.0" data-url="https://www.sounds.nl/detail/4273595/lp/various/earl&#x27;s_closet:_the_lost_archive_of_earl_mcgrath__1970-1980">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4273595/lp/various/earl&#x27;s_closet:_the_lost_archive_of_earl_mcgrath__1970-1980')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -14079,7 +13917,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4476857/lp/my_morning_jacket/is')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>My Morning Jacket - Is Colour Tbc 1 LP | Releasedatum: 21 maart 2025 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 20.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>My Morning Jacket - Is Colour Tbc 1 LP | Releasedatum: 21 maart 2025 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 20.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€20.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4476857/lp/my_morning_jacket/is" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -14109,6 +13947,24 @@
                 <td>Nocturama</td>
                 <td><b>€20.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4460214/lp/nick_cave_&amp;_the_bad_seeds/nocturama" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="20.0" data-url="https://www.sounds.nl/detail/4136719/lp/neil_young/young_shakespeare">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4136719/lp/neil_young/young_shakespeare')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[LP]</b></td>
+                <td>Young Shakespeare</td>
+                <td><b>€20.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/4136719/lp/neil_young/young_shakespeare" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="20.0" data-url="https://www.sounds.nl/detail/4488475/lp/various/this_is_northern_soul">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4488475/lp/various/this_is_northern_soul')" title="Verberg dit item"></td>
+                <td><span class="badge badge-sounds">Sounds.nl</span></td>
+                <td><b>[LP]</b></td>
+                <td>This Is Northern Soul</td>
+                <td><b>€20.00</b></td>
+                <td><a href="https://www.sounds.nl/detail/4488475/lp/various/this_is_northern_soul" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="22.0" data-url="https://www.sounds.nl/detail/4433657/lp/charles_brown/i_just_want_to_talk_to_you">
@@ -14316,15 +14172,6 @@
                 <td>Darkadelic</td>
                 <td><b>€25.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4334431/lp/damned/darkadelic" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="25.0" data-url="https://www.sounds.nl/detail/4507599/lp/dillinger/kingston_ruler_vol_2">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4507599/lp/dillinger/kingston_ruler_vol_2')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Kingston Ruler Vol.2</td>
-                <td><b>€25.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4507599/lp/dillinger/kingston_ruler_vol_2" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="25.0" data-url="https://www.sounds.nl/detail/4483349/lp/dirty_projectors_&amp;_david_longstreth/song_of_the_earth">
@@ -14682,7 +14529,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4526034/lp/bobby_krlic/him')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Bobby Krlic - Him 2 LP | Releasedatum: 21 november 2025 Genre: ORIGINAL SOUNDTRACK Op Voorraad Meer info &gt;&gt;&gt; € 25.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Bobby Krlic - Him 2 LP | Releasedatum: 21 november 2025 Genre: ORIGINAL SOUNDTRACK Op Voorraad Meer info &gt;&gt;&gt; € 25.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€25.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4526034/lp/bobby_krlic/him" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -14921,15 +14768,6 @@
                 <td><a href="https://www.sounds.nl/detail/4482522/lp/various/chalice_a_fe_dub" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="25.0" data-url="https://www.sounds.nl/detail/4303063/lp/various/a_very_cool_christmas_1">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4303063/lp/various/a_very_cool_christmas_1')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>A Very Cool Christmas 1</td>
-                <td><b>€25.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4303063/lp/various/a_very_cool_christmas_1" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="25.0" data-url="https://www.sounds.nl/detail/4530058/lp/various/charlie&#x27;s_angels_(music_from_the_motion_picture)">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4530058/lp/various/charlie&#x27;s_angels_(music_from_the_motion_picture)')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
@@ -15144,15 +14982,6 @@
                 <td>Scream Vi</td>
                 <td><b>€35.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4369277/lp/sven_faulconer_brian_tyler/scream_vi" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="35.0" data-url="https://www.sounds.nl/detail/4493360/lp/t-rex/bolan_b-sides">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4493360/lp/t-rex/bolan_b-sides')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Bolan B-sides</td>
-                <td><b>€35.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4493360/lp/t-rex/bolan_b-sides" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="35.0" data-url="https://www.sounds.nl/detail/4444914/cd/devin_townsend/powernerd">
@@ -15402,7 +15231,7 @@
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4425254/lp/deep_purple/=1')" title="Verberg dit item"></td>
                 <td><span class="badge badge-sounds">Sounds.nl</span></td>
                 <td><b>[LP]</b></td>
-                <td>Deep Purple - =1 3x10&quot;+2xlp+cd+dvd+t-shirt 180g 8 LP | Releasedatum: 19 juli 2024 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 65.00 Nu besteld, a.s. maandag verstuurd. In Winkelwagentje</td>
+                <td>Deep Purple - =1 3x10&quot;+2xlp+cd+dvd+t-shirt 180g 8 LP | Releasedatum: 19 juli 2024 Genre: ROCK Op Voorraad Meer info &gt;&gt;&gt; € 65.00 Nu besteld, morgen verstuurd. In Winkelwagentje</td>
                 <td><b>€65.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4425254/lp/deep_purple/=1" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
@@ -15459,15 +15288,6 @@
                 <td>Joni Mitchell Archives, Vol. 3</td>
                 <td><b>€80.00</b></td>
                 <td><a href="https://www.sounds.nl/detail/4383244/lp/joni_mitchell/joni_mitchell_archives__vol__3" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="80.0" data-url="https://www.sounds.nl/detail/4430570/lp/police/synchronicity">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.sounds.nl/detail/4430570/lp/police/synchronicity')" title="Verberg dit item"></td>
-                <td><span class="badge badge-sounds">Sounds.nl</span></td>
-                <td><b>[LP]</b></td>
-                <td>Synchronicity</td>
-                <td><b>€80.00</b></td>
-                <td><a href="https://www.sounds.nl/detail/4430570/lp/police/synchronicity" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="90.0" data-url="https://www.sounds.nl/detail/4224789/lp/eagles/on_the_border">
@@ -17414,6 +17234,15 @@
                 <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/john-legend-get-lifted-lp" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
+            <tr data-price="5.0" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/dan-german-never-settle-lp">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/dan-german-never-settle-lp')" title="Verberg dit item"></td>
+                <td><span class="badge badge-velvet">Velvet Music</span></td>
+                <td><b>[LP]</b></td>
+                <td>Dan German - Never settle (LP) - Velvet Music</td>
+                <td><b>€5.00</b></td>
+                <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/dan-german-never-settle-lp" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
             <tr data-price="5.25" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-cd/products/the-streets-the-darker-the-shadow-the-brighter-the-light-cd">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-cd/products/the-streets-the-darker-the-shadow-the-brighter-the-light-cd')" title="Verberg dit item"></td>
                 <td><span class="badge badge-velvet">Velvet Music</span></td>
@@ -17567,15 +17396,6 @@
                 <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/holly-golightly-singles-round-up-24tr-lp" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="6.0" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/tears-for-fears-tipping-point-lp">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/tears-for-fears-tipping-point-lp')" title="Verberg dit item"></td>
-                <td><span class="badge badge-velvet">Velvet Music</span></td>
-                <td><b>[LP]</b></td>
-                <td>Tears For Fears - Tipping point (LP) - Velvet Music</td>
-                <td><b>€6.00</b></td>
-                <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/tears-for-fears-tipping-point-lp" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="6.0" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/roy-orbison-his-ultimate-collection-lp">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/roy-orbison-his-ultimate-collection-lp')" title="Verberg dit item"></td>
                 <td><span class="badge badge-velvet">Velvet Music</span></td>
@@ -17610,15 +17430,6 @@
                 <td>Echo &amp; The Bunnymen - Crocodiles (LP) - Velvet Music</td>
                 <td><b>€6.25</b></td>
                 <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/echo-the-bunnymen-crocodiles-lp" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
-            <tr data-price="6.25" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/ryan-adams-wednesdays-lp">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/ryan-adams-wednesdays-lp')" title="Verberg dit item"></td>
-                <td><span class="badge badge-velvet">Velvet Music</span></td>
-                <td><b>[LP]</b></td>
-                <td>Ryan Adams - Wednesdays (LP) - Velvet Music</td>
-                <td><b>€6.25</b></td>
-                <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/ryan-adams-wednesdays-lp" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="6.25" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/ron-sexsmith-long-player-late-bloomer-lp">
@@ -18404,15 +18215,6 @@
                 <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/various-jazz-dispensary-at-the-movies-lp" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="10.0" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/dizzy-gillespie-quintet-live-in-las-vegas-1963-lp">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/dizzy-gillespie-quintet-live-in-las-vegas-1963-lp')" title="Verberg dit item"></td>
-                <td><span class="badge badge-velvet">Velvet Music</span></td>
-                <td><b>[LP]</b></td>
-                <td>Dizzy Gillespie Quintet - Live in las vegas 1963 (LP) - Velvet Music</td>
-                <td><b>€10.00</b></td>
-                <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/dizzy-gillespie-quintet-live-in-las-vegas-1963-lp" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="10.0" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/charles-mingus-incarnations-lp">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/charles-mingus-incarnations-lp')" title="Verberg dit item"></td>
                 <td><span class="badge badge-velvet">Velvet Music</span></td>
@@ -18519,6 +18321,15 @@
                 <td>Fleetwood Mac - Live In Seattle 1970 (LP) - Velvet Music</td>
                 <td><b>€10.00</b></td>
                 <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/fleetwood-mac-live-in-seattle-1970-lp" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="10.0" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/elvin-jones-midnight-walk-lp">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/elvin-jones-midnight-walk-lp')" title="Verberg dit item"></td>
+                <td><span class="badge badge-velvet">Velvet Music</span></td>
+                <td><b>[LP]</b></td>
+                <td>Elvin Jones - Midnight walk (LP) - Velvet Music</td>
+                <td><b>€10.00</b></td>
+                <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/elvin-jones-midnight-walk-lp" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="10.5" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/ronnell-bright-ronnell-bright-trio-1958-180gram-lp">
@@ -18825,6 +18636,15 @@
                 <td>Madrugada - Deep end (LP) - Velvet Music</td>
                 <td><b>€13.00</b></td>
                 <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/madrugada-deep-end-lp" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="13.25" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/depeche-mode-memento-mori-lp-1">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/depeche-mode-memento-mori-lp-1')" title="Verberg dit item"></td>
+                <td><span class="badge badge-velvet">Velvet Music</span></td>
+                <td><b>[LP]</b></td>
+                <td>Depeche Mode - Memento mori (LP) - Velvet Music</td>
+                <td><b>€13.25</b></td>
+                <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/depeche-mode-memento-mori-lp-1" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="13.49" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/guvna-b-the-village-is-on-fire-lp">
@@ -19349,15 +19169,6 @@
                 <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/acid-king-middle-of-nowhere-center-of-everywhere-orange-white-vinyl-lp" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="23.99" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/morrissey-make-up-is-a-lie-lp">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/morrissey-make-up-is-a-lie-lp')" title="Verberg dit item"></td>
-                <td><span class="badge badge-velvet">Velvet Music</span></td>
-                <td><b>[LP]</b></td>
-                <td>Morrissey - Make-up is a lie (LP) - Velvet Music</td>
-                <td><b>€23.99</b></td>
-                <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/morrissey-make-up-is-a-lie-lp" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="24.99" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/dexys-the-feminine-divine-lp-1">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/dexys-the-feminine-divine-lp-1')" title="Verberg dit item"></td>
                 <td><span class="badge badge-velvet">Velvet Music</span></td>
@@ -19430,15 +19241,6 @@
                 <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/bruce-springsteen-the-ghost-of-tom-joad-lp" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
-            <tr data-price="24.99" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/guillermo-portabales-el-carretero-lp">
-                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/guillermo-portabales-el-carretero-lp')" title="Verberg dit item"></td>
-                <td><span class="badge badge-velvet">Velvet Music</span></td>
-                <td><b>[LP]</b></td>
-                <td>Guillermo Portabales - El carretero (LP) - Velvet Music</td>
-                <td><b>€24.99</b></td>
-                <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/guillermo-portabales-el-carretero-lp" target="_blank" class="buy-btn">Bekijk</a></td>
-            </tr>
-
             <tr data-price="25.99" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/litzberg-moving-on-lp">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/litzberg-moving-on-lp')" title="Verberg dit item"></td>
                 <td><span class="badge badge-velvet">Velvet Music</span></td>
@@ -19484,6 +19286,15 @@
                 <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/hawkwind-stories-from-time-and-space-lp" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
+            <tr data-price="27.99" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/low-hey-what-lp">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/low-hey-what-lp')" title="Verberg dit item"></td>
+                <td><span class="badge badge-velvet">Velvet Music</span></td>
+                <td><b>[LP]</b></td>
+                <td>Low - Hey what (LP) - Velvet Music</td>
+                <td><b>€27.99</b></td>
+                <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/low-hey-what-lp" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
             <tr data-price="29.99" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/tove-styrke-kiddo-lp">
                 <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/tove-styrke-kiddo-lp')" title="Verberg dit item"></td>
                 <td><span class="badge badge-velvet">Velvet Music</span></td>
@@ -19527,6 +19338,15 @@
                 <td>Blackpink - Deadline PINK Version (3rd MINI ALBUM CD) - Velvet Music</td>
                 <td><b>€34.99</b></td>
                 <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-cd/products/blackpink-deadline-pink-version-3rd-mini-album-cd" target="_blank" class="buy-btn">Bekijk</a></td>
+            </tr>
+
+            <tr data-price="36.99" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/portishead-portishead-lp">
+                <td style="text-align: center;"><input type="checkbox" onchange="hideItem(this, 'https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/portishead-portishead-lp')" title="Verberg dit item"></td>
+                <td><span class="badge badge-velvet">Velvet Music</span></td>
+                <td><b>[LP]</b></td>
+                <td>Portishead - Portishead (LP) - Velvet Music</td>
+                <td><b>€36.99</b></td>
+                <td><a href="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/portishead-portishead-lp" target="_blank" class="buy-btn">Bekijk</a></td>
             </tr>
 
             <tr data-price="44.99" data-url="https://www.velvetmusic.nl/collections/aanbiedingen-lp/products/ost-original-soundtrack-dawn-of-the-dead-coloured-lp">
